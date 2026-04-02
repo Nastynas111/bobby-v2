@@ -1,0 +1,31 @@
+{
+  "name": "bobby-v2-trader",
+  "version": "2.0.0",
+  "description": "Bobby v2.0 — Multi-Layer Intelligent Crypto Trader with Conviction Gating",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js",
+    "test": "node agent.js --dry-run",
+    "logs": "tail -f bobby-v2-trades.json"
+  },
+  "keywords": [
+    "crypto",
+    "trading",
+    "ai",
+    "hyperliquid",
+    "bitcoin",
+    "ethereum"
+  ],
+  "author": "Nacim",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.31.0",
+    "@nktkas/hyperliquid": "^2.7.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.11.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
